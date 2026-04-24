@@ -1,0 +1,15 @@
+{
+  "mappings": {
+    "dynamic": false,
+    "fields": {
+      "description": {
+        "type": "string",
+        "analyzer": "lucene.standard"
+      },
+      "model": {
+        "type": "string",
+        "analyzer": "lucene.standard"
+      }
+    }
+  }
+}
